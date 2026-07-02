@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sherwin — Software Developer & Web Developer. Building modern websites, scalable applications, and user-focused digital solutions.">
+  <meta name="keywords" content="Sherwin, Software Developer, Web Developer, Portfolio, React, JavaScript, Node.js">
+  <meta name="author" content="Sherwin">
+  <meta property="og:title" content="Sherwin | Software Developer & Web Developer">
+  <meta property="og:description" content="Building modern websites, scalable applications, and user-focused digital solutions.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0F172A">
+  <title>Sherwin | Software Developer & Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loader" class="loader" role="status" aria-label="Loading">
+    <div class="loader-content">
+      <div class="loader-logo">S</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- Scroll Progress -->
+  <div id="scrollProgress" class="scroll-progress" role="progressbar" aria-label="Page scroll progress"></div>
+
+  <!-- Navigation -->
+  <nav id="navbar" class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <ul class="nav-links" id="navLinks" role="menubar">
+        <li role="none"><a href="#hero" class="nav-link active" role="menuitem">Home</a></li>
+        <li role="none"><a href="#about" class="nav-link" role="menuitem">About</a></li>
+        <li role="none"><a href="#services" class="nav-link" role="menuitem">What I Do</a></li>
+        <li role="none"><a href="#skills" class="nav-link" role="menuitem">Skills</a></li>
+        <li role="none"><a href="#projects" class="nav-link" role="menuitem">Projects</a></li>
+        <li role="none"><a href="#reviews" class="nav-link" role="menuitem">Reviews</a></li>
+        <li role="none"><a href="#contact" class="nav-link" role="menuitem">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Overlay -->
+  <div id="mobileOverlay" class="mobile-overlay" aria-hidden="true"></div>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero" aria-label="Hero introduction">
+    <div class="hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+    <div class="hero-container">
+      <div class="hero-content">
+        <p class="hero-greeting">Hi, I'm</p>
+        <h1 class="hero-name">Sherwin</h1>
+        <h2 class="hero-title"><span id="typedText"></span><span class="cursor">|</span></h2>
+        <p class="hero-description">
+          I am Sherwin, a 16-year-old Software Developer and Web Developer with over two years of programming experience. I began my journey into software development at the age of 14 and have since dedicated myself to building modern websites, scalable applications, and user-focused digital solutions. I enjoy solving complex problems through clean, efficient code while continuously learning new technologies to improve my craft.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">
+            <span>View My Projects</span>
+            <i class="fas fa-arrow-right btn-icon"></i>
+          </a>
+          <a href="#contact" class="btn btn-secondary">
+            <span>Contact Me</span>
+          </a>
+        </div>
+        <div class="hero-status">
+          <span class="status-dot"></span>
+          Available for projects
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="image-showcase" id="imageShowcase" aria-label="Project showcase slideshow">
+          <div class="slide active">
+            <img src="https://photouploads.com/i/jL1y.jpg" alt="Project Screenshot 1" class="slide-img">
+          </div>
+          <div class="slide">
+            <div class="slide-content">
+              <i class="fas fa-laptop-code"></i>
+              <span>Project Screenshot 2</span>
+            </div>
+          </div>
+          <div class="slide">
+            <div class="slide-content">
+              <i class="fas fa-mobile-alt"></i>
+              <span>Project Screenshot 3</span>
+            </div>
+          </div>
+          <div class="showcase-shine"></div>
+        </div>
+        <div class="showcase-indicators" id="showcaseIndicators" role="tablist" aria-label="Slideshow indicators">
+          <button role="tab" aria-selected="true" aria-label="Slide 1" class="active"></button>
+          <button role="tab" aria-selected="false" aria-label="Slide 2"></button>
+          <button role="tab" aria-selected="false" aria-label="Slide 3"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about" aria-label="About me">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">About Me</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-story reveal">
+          <p class="about-text">
+            My passion for programming began at the age of 14, and since then, I have been on an exciting journey of continuous learning and creation. Every line of code I write is driven by a desire to solve real-world problems and build digital experiences that make a difference.
+          </p>
+          <p class="about-text">
+            I specialize in both software and web development, crafting modern applications that are not only functional but also visually compelling. Whether working on frontend interfaces or backend systems, I approach each project with dedication, attention to detail, and a commitment to writing clean, efficient, maintainable code.
+          </p>
+          <p class="about-text">
+            As a lifelong learner, I constantly explore new technologies and methodologies to stay at the cutting edge of the industry. My goal is to create software that people love to use, while growing as a developer and contributing to meaningful projects.
+          </p>
+          <div class="about-info">
+            <div class="info-item"><span class="info-label">Name:</span> Sherwin</div>
+            <div class="info-item"><span class="info-label">Age:</span> 16</div>
+            <div class="info-item"><span class="info-label">Started Programming:</span> 14 Years Old</div>
+            <div class="info-item"><span class="info-label">Experience:</span> 2+ Years</div>
+            <div class="info-item"><span class="info-label">Specialization:</span> Software Development, Web Development</div>
+          </div>
+        </div>
+        <div class="about-stats reveal">
+          <div class="stat-card">
+            <div class="stat-icon"><i class="fas fa-briefcase"></i></div>
+            <div class="stat-number" data-target="2">0</div>
+            <p class="stat-label">Years of Experience</p>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon"><i class="fas fa-project-diagram"></i></div>
+            <div class="stat-number" data-target="15">0</div>
+            <p class="stat-label">Projects Completed</p>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon"><i class="fas fa-microchip"></i></div>
+            <div class="stat-number" data-target="12">0</div>
+            <p class="stat-label">Technologies Learned</p>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon"><i class="fas fa-smile"></i></div>
+            <div class="stat-number" data-target="10">0</div>
+            <p class="stat-label">Happy Clients</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What I Do Section -->
+  <section id="services" class="services" aria-label="Services I provide">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">What I Do</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="fas fa-globe"></i></div>
+          <h3 class="service-title">Custom Web Development</h3>
+          <p class="service-desc">Building bespoke websites tailored to your unique requirements with modern technologies and best practices.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="fas fa-cogs"></i></div>
+          <h3 class="service-title">Software Development</h3>
+          <p class="service-desc">Developing robust, scalable software solutions designed to solve complex problems efficiently.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="fas fa-mobile-screen"></i></div>
+          <h3 class="service-title">Responsive Website Design</h3>
+          <p class="service-desc">Creating fluid, adaptable layouts that deliver a seamless experience across all devices.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="fas fa-paint-brush"></i></div>
+          <h3 class="service-title">Frontend Development</h3>
+          <p class="service-desc">Crafting intuitive interfaces with clean code and smooth, engaging user interactions.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="fas fa-server"></i></div>
+          <h3 class="service-title">Backend Development</h3>
+          <p class="service-desc">Building powerful server-side systems, APIs, and databases that power modern applications.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="fas fa-database"></i></div>
+          <h3 class="service-title">Database Design</h3>
+          <p class="service-desc">Architecting efficient, secure database structures optimized for performance and scalability.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="fas fa-tools"></i></div>
+          <h3 class="service-title">Website Maintenance</h3>
+          <p class="service-desc">Providing ongoing support, updates, and optimization to keep your website running smoothly.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="fas fa-pencil-ruler"></i></div>
+          <h3 class="service-title">UI/UX Implementation</h3>
+          <p class="service-desc">Translating designs into polished, pixel-perfect interfaces with a focus on usability.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills" aria-label="My skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">Skills</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-category reveal">
+          <h3 class="skill-category-title"><i class="fas fa-paint-brush"></i> Frontend</h3>
+          <div class="skill-bar">
+            <div class="skill-info"><span>HTML5</span><span class="skill-percent" data-target="95">0%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="95"></div></div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-info"><span>CSS3</span><span class="skill-percent" data-target="90">0%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="90"></div></div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-info"><span>JavaScript</span><span class="skill-percent" data-target="85">0%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="85"></div></div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-info"><span>React</span><span class="skill-percent" data-target="75">0%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="75"></div></div>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <h3 class="skill-category-title"><i class="fas fa-server"></i> Backend</h3>
+          <div class="skill-bar">
+            <div class="skill-info"><span>PHP</span><span class="skill-percent" data-target="80">0%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="80"></div></div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-info"><span>Node.js</span><span class="skill-percent" data-target="70">0%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="70"></div></div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-info"><span>MySQL</span><span class="skill-percent" data-target="75">0%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="75"></div></div>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <h3 class="skill-category-title"><i class="fas fa-code"></i> Programming Languages</h3>
+          <div class="skill-bar">
+            <div class="skill-info"><span>Java</span><span class="skill-percent" data-target="70">0%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="70"></div></div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-info"><span>Python</span><span class="skill-percent" data-target="80">0%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="80"></div></div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-info"><span>C#</span><span class="skill-percent" data-target="65">0%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="65"></div></div>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <h3 class="skill-category-title"><i class="fas fa-tools"></i> Development Tools</h3>
+          <div class="skill-bar">
+            <div class="skill-info"><span>Git</span><span class="skill-percent" data-target="85">0%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="85"></div></div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-info"><span>GitHub</span><span class="skill-percent" data-target="85">0%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="85"></div></div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-info"><span>VS Code</span><span class="skill-percent" data-target="95">0%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="95"></div></div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-info"><span>Figma</span><span class="skill-percent" data-target="70">0%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="70"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects" aria-label="My projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">Projects</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card reveal">
+          <div class="project-image">
+            <img src="https://photouploads.com/i/jL1y.jpg" alt="Project Screenshot" class="project-img">
+          </div>
+          <div class="project-info">
+            <h3 class="project-name">Inventory System</h3>
+            <p class="project-desc">A brief description of the project goes here. Explain what it does and the problem it solves.</p>
+            <div class="project-tech">
+              <span>Tech 1</span>
+              <span>Tech 2</span>
+              <span>Tech 3</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="btn btn-small btn-primary"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+              <a href="#" class="btn btn-small btn-outline"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+        </div>
+        <div class="project-card reveal">
+          <div class="project-image">
+            <div class="project-placeholder">
+              <i class="fas fa-image"></i>
+              <span>Project Screenshot</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-name">Log In Form</h3>
+            <p class="project-desc">A brief description of the project goes here. Explain what it does and the problem it solves.</p>
+            <div class="project-tech">
+              <span>Tech 1</span>
+              <span>Tech 2</span>
+              <span>Tech 3</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="btn btn-small btn-primary"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+              <a href="#" class="btn btn-small btn-outline"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+        </div>
+        <div class="project-card reveal">
+          <div class="project-image">
+            <div class="project-placeholder">
+              <i class="fas fa-image"></i>
+              <span>Project Screenshot</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-name">Store</h3>
+            <p class="project-desc">A brief description of the project goes here. Explain what it does and the problem it solves.</p>
+            <div class="project-tech">
+              <span>Tech 1</span>
+              <span>Tech 2</span>
+              <span>Tech 3</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="btn btn-small btn-primary"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+              <a href="#" class="btn btn-small btn-outline"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews Section -->
+  <section id="reviews" class="reviews" aria-label="Client reviews">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">Reviews</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="carousel-container reveal">
+        <div class="carousel-track" id="carouselTrack">
+          <div class="review-card">
+            <div class="review-photo"><i class="fas fa-user-circle"></i></div>
+            <h3 class="review-name">Lance S.</h3>
+            <p class="review-position">ICT CLUB, Philippines</p>
+            <div class="review-stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p class="review-text">Working with Sherwin was a great experience. He consistently demonstrated professionalism, technical expertise, and strong problem-solving skills throughout every project. His ability to develop responsive, user-friendly web applications and software solutions is impressive. He communicates effectively, meets deadlines, and is always willing to improve his work based on feedback. I highly recommend Sherwin to anyone looking for a reliable and talented web and software developer.</p>
+          </div>
+          <div class="review-card">
+            <div class="review-photo"><i class="fas fa-user-circle"></i></div>
+            <h3 class="review-name">Aldrei S.</h3>
+            <p class="review-position">BSIT Student, Philippines</p>
+            <div class="review-stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p class="review-text">Sherwin is a skilled and dependable web and software developer who consistently produces quality work. His attention to detail, creativity, and problem-solving abilities make every project stand out. He is easy to work with, communicates well, and always strives to deliver the best possible results. I highly recommend him to anyone looking for a professional and dedicated developer.</p>
+          </div>
+          <div class="review-card">
+            <div class="review-photo"><i class="fas fa-user-circle"></i></div>
+            <h3 class="review-name">Michael R.</h3>
+            <p class="review-position">Software Engineer, United States</p>
+            <div class="review-stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p class="review-text">Sherwin is an exceptional web and software developer with a strong eye for detail and user experience. He consistently delivers clean, efficient, and well-structured solutions. His professionalism, communication, and commitment to quality make him a valuable developer to collaborate with. I highly recommend his services.</p>
+          </div>
+          <div class="review-card">
+            <div class="review-photo"><i class="fas fa-user-circle"></i></div>
+            <h3 class="review-name">Daniel W.</h3>
+            <p class="review-position">Full-Stack Developer, Canada</p>
+            <div class="review-stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p class="review-text">Working with Sherwin was a great experience. He quickly understands project requirements and turns ideas into polished, functional applications. His technical skills, reliability, and dedication to continuous improvement make him someone I would gladly work with again.</p>
+          </div>
+          <div class="review-card">
+            <div class="review-photo"><i class="fas fa-user-circle"></i></div>
+            <h3 class="review-name">Ethan J.</h3>
+            <p class="review-position">UI/UX Designer, Australia</p>
+            <div class="review-stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p class="review-text">Sherwin combines technical expertise with a strong sense of design and usability. He creates modern, responsive websites and software that are both visually appealing and easy to use. His work ethic and attention to detail are truly impressive.</p>
+          </div>
+        </div>
+        <div class="carousel-dots" id="carouselDots" role="tablist" aria-label="Review navigation"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact" aria-label="Contact me">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">Contact Me</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-form-wrapper reveal">
+          <form id="contactForm" class="contact-form" action="https://formspree.io/f/mykqpwoy" method="POST" novalidate>
+            <div class="form-group">
+              <input type="text" id="fullName" name="fullName" placeholder="Full Name" required autocomplete="name">
+              <span class="form-error"></span>
+            </div>
+            <div class="form-group">
+              <input type="email" id="email" name="email" placeholder="Email Address" required autocomplete="email">
+              <span class="form-error"></span>
+            </div>
+            <div class="form-group">
+              <input type="text" id="subject" name="subject" placeholder="Subject" required>
+              <span class="form-error"></span>
+            </div>
+            <div class="form-group">
+              <textarea id="message" name="message" rows="6" placeholder="Your Message" required></textarea>
+              <span class="form-error"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-submit">
+              <span>Send Message</span>
+              <i class="fas fa-paper-plane btn-icon"></i>
+            </button>
+          </form>
+        </div>
+        <div class="contact-info reveal">
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <h4>Email</h4>
+              <p><a href="https://mail.google.com/mail/u/0/?view=cm&amp;fs=1&amp;to=sherwindelavega60@gmail.com" target="_blank" rel="noopener noreferrer">sherwindelavega60@gmail.com</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+            <div>
+              <h4>Phone</h4>
+              <p><a href="tel:+639949587193">09949587193</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fab fa-viber"></i></div>
+            <div>
+              <h4>Viber</h4>
+              <p><a href="viber://chat?number=%2B639949587193" target="_blank" rel="noopener noreferrer">09949587193</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+            <div>
+              <h4>WhatsApp</h4>
+              <p><a href="https://wa.me/639949587193" target="_blank" rel="noopener noreferrer">09949587193</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-location-dot"></i></div>
+            <div>
+              <h4>Location</h4>
+              <p>Nueva Ecija, Philippines</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fab fa-github"></i></div>
+            <div>
+              <h4>GitHub</h4>
+              <p><a href="https://github.com/sherwindelavega60-wq" target="_blank" rel="noopener noreferrer">github.com/sherwindelavega60-wq</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
+            <div>
+              <h4>LinkedIn</h4>
+              <p>linkedin.com/in/yourusername</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fab fa-facebook-f"></i></div>
+            <div>
+              <h4>Facebook</h4>
+              <p><a href="https://www.facebook.com/shxrwinnn" target="_blank" rel="noopener noreferrer">facebook.com/shxrwinnn</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand reveal">
+          <h3>Sherwin</h3>
+          <p>Software Developer &amp; Web Developer</p>
+        </div>
+        <div class="footer-links reveal">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">What I Do</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-social reveal">
+          <h4>Follow Me</h4>
+          <div class="social-icons">
+            <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://mail.google.com/mail/u/0/?view=cm&amp;fs=1&amp;to=sherwindelavega60@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Gmail"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom reveal">
+        <p>&copy; 2026 Sherwin. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
